@@ -1,0 +1,68 @@
+[
+    { 
+        "title": "Capturing a Forensically Sound Image", 
+        "description": "Digital forensics is rapidly growing field of information security. The hacker needs to understand what evidence can be recovered and the security engineer needs to know how to find it.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2016/09/19/Digital-Forensics-Part-1-Capturing-a-Forensically-Sound-Image" 
+    },
+    { 
+        "title": "Live Memory Acquisition and Analysis", 
+        "description": "In some cases, the forensic investigator will need to grab an image of the live memory. Remember, RAM is volatile and once the system is turned off, any information in RAM will be likely lost.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2016/09/27/Digital-Forensics-Part-2-Live-Memory-Acquisition-and-Analysis" 
+    },
+    { 
+        "title": "Recovering Deleted Files", 
+        "description": "Among the most fundamental skills necessary for a forensic investigator, recovering deleted files is probably the most basic. As you know, files that are \"deleted\" remain on the storage medium until overwritten. ",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2016/10/10/Digital-Forensics-Part-3-Recovering-Deleted-Files"
+    },
+    { 
+        "title": "Finding Key Evidence", 
+        "description": "In this lab, we will use Autopsy to do file analysis. In other words, we will be using Autopsy to find keywords, file types, metadata, etc. that may be useful in finding evidence to support our case.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2016/10/14/digital-forensics-part-4-finding-key-evidence-in-the-forensic-image" 
+    },
+    { 
+        "title": "Analyzing the Registry for Evidence", 
+        "description": "Although nearly all Microsoft Windows users are aware that their system has a registry, few understand what it does, and even fewer understand how to manipulate it for their purposes. ",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2016/10/21/Digital-Forensics-Part-5-Analyzing-the-Windows-Registry-for-Evidence" 
+    },
+    { 
+        "title": "Analyzing Windows Pre-Fetch Files for Evidence", 
+        "description": "The prefetch system does what its name implies—it prefetches files that the system anticipates the user will need and loads them into memory making the \"fetch\" of the files faster and more efficient.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2016/11/02/Digital-Forensics-Part-6-Analyzing-Windows-Pre-fetch-Files-for-Evidence" 
+    },
+    { 
+        "title": "Browser Forensics", 
+        "description": "Since so much activity is conducted using the browser online, we should be able to find artifacts or evidence of nearly all the suspect's activity in the browser and its associated directories and databases.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2016/11/17/Digital-Forensics-Part-7-Browser-Forensics" 
+    },
+    { 
+        "title": "Live Analysis with sysinternals", 
+        "description": "Many times as a forensic investigator, we need to examine a live system in a corporate investigation or incident response, without the need or the time to make a forensic image.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2016/11/29/Digital-Forensics-Part-7-Live-Analysis-with-sysinternals" 
+    },
+    { 
+        "title": "Extracting EXIF Information from Graphic Files", 
+        "description": "Most digital devices \"stamp\" information on these graphic images that can tell us a lot about the who, what, when, and where the pictures were taken. This information is known as EXIF data and can very often be useful to the forensic investigator.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2017/05/29/Digital-Forensics-Part-9-Extracting-EXIF-Data-from-Graphics-Files" 
+    },
+    { 
+        "title": "Android Forensics", 
+        "description": "We now have portable smart phones and tablets being used throughout the consumer and business market. These add an extra challenge to the forensic investigator, but can also contain a cornucopia of information and evidence of the suspect's activity.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2018/03/25/Digital-Forensics-Part-10-Mobile-Forensics-Android" 
+    },
+    { 
+        "title": "Network Forensics", 
+        "description": "This is the second installment in that series and will focus upon network forensics. In other words, what can a network forensic investigator learn about the attacker during an investigation and how.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/network-forensics" 
+    }
+]
