@@ -1,0 +1,104 @@
+[
+    { 
+        "title": "Wireless Hacking Strategies", 
+        "description": "[page not found]",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/wireless-hacking-strategies" 
+    },
+    { 
+        "title": "Getting Started with aircrack-ng", 
+        "description": "Within this suite, there is a tool called aircrack-ng for cracking passwords, but to get to the cracking we need to do several steps using other tools.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2017/06/26/Wireless-Hacking-Getting-Started-with-aircrack-ng" 
+    },
+    { 
+        "title": "Hacking WEP", 
+        "description": "[page not found]",
+        "date": "",
+        "original_url": ""
+    },
+    { 
+        "title": "Hacking WPA2-PSK", 
+        "description": "The weakness in the WPA2-PSK system is that the encrypted password is shared in what is known as the 4-way handshake.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2017/06/27/Wireless-Hacking-Cracking-the-WPA2-PSK-with-aircrack-ng" 
+    },
+    { 
+        "title": "Continuous DoSing of a Wireless AP", 
+        "description": "In this tutorial, we will use Aircrack-ng and a BASH shell script that will DoS a wireless AP continuously. Unlike other resources on the web, APs are very easy to deny access to. ",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/continuous-dosing-a-wireless-ap" 
+    },
+    { 
+        "title": "Hacking WPS with Reaver", 
+        "description": "As the wireless access points proliferated, many manufacturers attempted to make them simpler to setup. To this end, many offered the \"push a button\" to set up. This was referred to as the Wi-Fi Protected Setup or WPS.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2018/02/07/Wireless-Hacking-How-to-Hack-the-WPS-PIN-with-Reaver" 
+    },
+    { 
+        "title": "Hacking WPA2-PSK without Password Cracking", 
+        "description": "People have complained that cracking WPA2 takes too long and that not all access points have WPS enabled. To help out in these situations, I present to you an almost surefire way to get a Wi-Fi password without cracking — Wifiphisher.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2018/06/20/Wireless-Hacking-How-to-Hack-a-Wi-Fi-AP-without-Cracking-Passwords" 
+    },
+    { 
+        "title": "Evading Wi-Fi Authentication", 
+        "description": "In many restaurants, hotels, airports, airplanes, and cafes, they have open authentication on the wireless AP, but once you connect to the AP, you are sent to a proxy that asks you for your credentials. What if you didn't have a credit card, or forgot your credit card, and needed to access the internet?",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/evading-wireless-authentication" 
+    },
+    { 
+        "title": "Evil Twin Attack to Spy", 
+        "description": "Set up a wireless Access Point (AP) that looks and acts identical to a legitimate AP. In this way, unsuspecting victims will connect to this AP for Internet access.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2019/01/18/wireless-hacking-part-10-creating-an-evil-twin-wi-fi-ap-to-eavesdrop-on-the-targets-traff" 
+    },
+    { 
+        "title": "Rogue Access Point Attack", 
+        "description": "[page not found]",
+        "date": "",
+        "original_url": "" 
+    },
+    { 
+        "title": "Wireless Kraack Attack", 
+        "description": "[page not found]",
+        "date": "",
+        "original_url": "" 
+    },
+    { 
+        "title": "Wi-Fi WPA2-PSK PMKID Attack", 
+        "description": "[page not found]",
+        "date": "",
+        "original_url": "" 
+    },
+    { 
+        "title": "Hacking WPA2-Enterprise", 
+        "description": "[page not found]",
+        "date": "",
+        "original_url": "" 
+    },
+    { 
+        "title": "Anatomy of Wi-Fi Frames", 
+        "description": "In this tutorial, we will be examining the Wi-Fi (802.11) protocol anatomy. It's great to know how to use the tools at our disposal to hack Wi-Fi, but if you want to develop your own tools, you will need to dig deeper into the Wi-Fi protocol in order to better understand it.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/wi-fi-hacking-anatomy-of-wi-fi-frames-for-hackers" 
+    },
+    { 
+        "title": "Creating a Wi-Fi Scanner in Python and Scapy", 
+        "description": "Although there are numerous tools to hack Wi-Fi (802.11), to create your own tools you will need to understand the Wi-Fi protocol.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/wi-fi-hacking-creating-a-wi-fi-scanner-with-python-and-scapy" 
+    },
+    { 
+        "title": "Automating Wi-Fi Hacking with wifite", 
+        "description": "[page not found]",
+        "date": "",
+        "original_url": "" 
+    },
+    { 
+        "title": "Hacking Wi-Fi with Bettercap", 
+        "description": "In this tutorial, we will be using this versatile tool, Bettercap, to find Wi-Fi AP's, de-authenticate the clients and capture their hashes with the PMKID attack.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/wi-fi-hacking-part-17-wi-fi-hacking-with-bettercap" 
+    }
+]
