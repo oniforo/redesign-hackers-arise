@@ -4,10 +4,12 @@ A redesign of the [Hackers Arise](https://hackers-arise.com/) website, built
 with [Next.js](https://nextjs.org/) (App Router), [MUI](https://mui.com/),
 and [Tailwind CSS](https://tailwindcss.com/).
 
-Hackers Arise was developed solely to help those who are interested in a
-career in cyber security, with tutorials on hacking, digital forensics,
-Linux, networking, and wireless security. This project reimplements the
-site's content and layout as a modern React/Next.js application.
+This is an unofficial, educational reimplementation of the Hackers Arise
+site — a resource for tutorials on hacking, digital forensics, Linux,
+networking, and wireless security. All original content and branding
+belong to [hackers-arise.com](https://hackers-arise.com/); this project
+rebuilds its layout and content as a modern React/Next.js app for
+learning purposes.
 
 ## Tech stack
 
