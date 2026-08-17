@@ -1,0 +1,50 @@
+[
+    { 
+        "title": "Networking Basics, pt. 1", 
+        "description": "My own take on networking basics to make certain that everyone here has these basic skills down, which I consider foundation skills for hacking.",
+        "date": "26/01/2023",
+        "original_url": "https://www.hackers-arise.com/post/networking-basics-for-hackers-part-1"
+    },
+    { 
+        "title": "Networking Basics, pt. 2", 
+        "description": "The basics of TCP/IP, Transmission Control Protocol (TCP) and Internet Protocol (IP), the most common protocols used on the internet for communication.",
+        "date": "29/11/2022",
+        "original_url": "https://www.hackers-arise.com/post/networking-basics-for-hackers-part-2"
+    },
+    { 
+        "title": "Netcat", 
+        "description": "Netcat is one of those few tools that every hacker should be familiar with. It is simple, elegant and has a multitude of uses.",
+        "date": "29/11/2022",
+        "original_url": "https://www.hackers-arise.com/post/netcat-the-all-powerful"
+    },
+    { 
+        "title": "XORing Basics", 
+        "description": "This guide is dedicated to those of you who are not familiar with this common technique in information technology, and as refresher for those who are.",
+        "date": "28/11/2022",
+        "original_url": "https://www.hackers-arise.com/post/basics-of-xoring"
+    },
+    { 
+        "title": "Regular Expressions Basics", 
+        "description": "Without understanding regex, you\"re not only hamstrung in scripting any language, but your ability to do more than simple search and replaces becomes very tedious.",
+        "date": "29/11/2022",
+        "original_url": "https://www.hackers-arise.com/post/introduction-to-regular-expressions-regex"
+    },
+    { 
+        "title": "Hexadecimal Basics", 
+        "description": "For those of you who may have been overwhelmed by this seemingly mysterious numbering system, I dedicate this brief introduction and overview of the hexadecimal numbering system.",
+        "date": "29/11/2022",
+        "original_url": "https://www.hackers-arise.com/post/basics-of-hexadecimal"
+    },
+    { 
+        "title": "The Hacker Methodology", 
+        "description": "Many newbie hackers seem to be confused regarding the process or methodology to employ a successful hack. Most want to simply go straight to the exploit without doing the due diligence to make certain that the hack will work and you won\"t get caught.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/the-hacker-methodology"
+    },
+    { 
+        "title": "Windows CMD Remote Commands", 
+        "description": "Many new hackers come from a Windows background, but seldom--if ever--use its built-in command-line tools. As a hacker, you will often be forced to control the target system using just Windows commands and no GUI.",
+        "date": "",
+        "original_url": "https://www.hackers-arise.com/post/2017/02/21/Windows-Remote-CMD-Commands-for-Hacking"
+    }
+]
