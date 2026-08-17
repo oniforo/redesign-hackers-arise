@@ -1,0 +1,79 @@
+[
+    { 
+        "title": "Getting Started", 
+        "description": "This series of articles is meant to provide the aspiring hacker the basics of Linux that every hacker needs to proceed to a professional, white hat hacker.",
+        "date": "26/01/2023",
+        "url": "#",
+        "original_url": "https://www.hackers-arise.com/post/2016/08/04/Linux-Basics-for-the-Aspiring-Hacker-Part-1"
+    },    
+    { 
+        "title": "Finding Stuff", 
+        "description": "This tutorial is focused on finding what you are looking for in Linux via the command line.",
+        "date": "29/11/2022",
+        "url": "#",
+        "original_url": "https://www.hackers-arise.com/post/2016/08/08/Linux-Basics-for-the-Aspiring-Hacker-Part-2-Finding-stuff"
+    },
+    { 
+        "title": "Creating, Removing and Renaming Files and Directories", 
+        "description": "In this tutorial we will be looking at how to: create a file, create a directory, remove a file, copy a file, rename a file and remove a directory",
+        "date": "29/11/2022",
+        "url": "#",
+        "original_url": "https://www.hackers-arise.com/post/2016/08/19/linux-basics-for-the-aspiring-hacker-part-3-creating-removing-and-renaming-files-and-dire"
+    },
+    { 
+        "title": "Networking", 
+        "description": "As a hacker, networking is critical. We need to manage and manipulate our ability to connect with other computers to optimize our ability to compromise another machine.",
+        "date": "28/11/2022",
+        "url": "#",
+        "original_url": "https://www.hackers-arise.com/post/2016/09/02/Linux-Basics-for-the-Aspiring-Hacker-Part-4-Networking"
+    },
+    { 
+        "title": "Adding and Removing Software", 
+        "description": "One of the most fundamental tasks in Linux or--for that matter--any operating system, is adding and removing software. We often need to install software that did not come with our distribution or remove unwanted software.",
+        "date": "29/11/2022",
+        "url": "#",
+        "original_url": "https://www.hackers-arise.com/post/2016/10/26/Linux-for-Hackers-Part-5-Adding-and-Removing-Software"
+    },
+    { 
+        "title": "Managing Permissions", 
+        "description": "Linux has system to manage who can read, write and execute any file. In this way, the owner of the file can decide who can read, write or execute their file.",
+        "date": "29/11/2022",
+        "url": "#",
+        "original_url": "https://www.hackers-arise.com/post/2016/11/04/Linux-for-Hackers-Part-7-Managing-File-Permissions"
+    },
+    { 
+        "title": "BASH Basics", 
+        "description": "To become an elite hacker, you not only need to have advanced shell scripting skills, but also the ability to script in one of the widely-used scripting languages such as Ruby, Python or Perl.",
+        "date": "",
+        "url": "#",
+        "original_url": "https://www.hackers-arise.com/post/2016/11/11/Linux-for-Hackers-Part-7-BASH-Scripting-Basics"
+    },
+    { 
+        "title": "Managing the User Environment", 
+        "description": "To get the most from our Linux hacking system, you need to both understand and manage environment variables for optimal performance, convenience and possibly, even stealth.",
+        "date": "",
+        "url": "#",
+        "original_url": "https://www.hackers-arise.com/post/2017/05/24/Linux-for-Hackers-Part-8-Managing-the-User-Environment"
+    },
+    { 
+        "title": "Text Manipulation", 
+        "description": "To reconfigure an application in Linux, we simply need to open the configuration file, change the text, re-save, and then restart the application and our reconfiguration is applied.",
+        "date": "",
+        "url": "#",
+        "original_url": "https://www.hackers-arise.com/post/2016/12/07/Linux-for-Hackers-Part-9-Text-Manipulation"
+    },
+    { 
+        "title": "Loadable Kernel Modules", 
+        "description": "LKM's are critical to the Linux administrator as they provide them the capability to add functionality to the kernel without having to recompile the kernel.",
+        "date": "",
+        "url": "#",
+        "original_url": "https://www.hackers-arise.com/post/2017/11/03/Linux-for-Hackers-Part-10-Loadable-Kernel-Modules-LKM"
+    },
+    { 
+        "title": "Linux Firewalls (iptables)", 
+        "description": "Linux has a number of firewalls available to the infosec practitioner that can be crucial to securing their systems without the high cost of commercial systems.",
+        "date": "",
+        "url": "#",
+        "original_url": "https://www.hackers-arise.com/post/linux-basics-for-hackers-part-11-linux-firewalls-iptables"
+    }
+]
